@@ -1,5 +1,13 @@
 {
   "version": 2,
-  "licenses": [],
+  "licenses": [
+    {
+      "hash": "f8827109e21b622ec1ebb9b5ef8ebe1caf1e9ba38f3a229d19c9bf5dc9096650",
+      "status": "active",
+      "createdAt": "2026-11-30T19:22:19.948Z",
+      "expiresAt": "permanent",
+      "tokenType": "telegram_bot"
+    }
+  ],
   "roles": {}
 }
