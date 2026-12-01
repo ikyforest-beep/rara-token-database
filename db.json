@@ -23,5 +23,11 @@
       "tokenType": "telegram_bot"
     }
   ],
-  "roles": {}
+  "roles": {
+    "1868222416": {
+      "role": "PREMIUM",
+      "by": "8804078143",
+      "at": "2026-12-01T06:07:05.389Z"
+    }
+  }
 }
