@@ -196,6 +196,13 @@
       "createdAt": "2026-12-09T13:20:49.804Z",
       "expiresAt": "permanent",
       "tokenType": "telegram_bot"
+    },
+    {
+      "hash": "e8c6ca3aff58b24647ecef211fa4e3349bb65fc69dd292f98bdd216b33b6b740",
+      "status": "active",
+      "createdAt": "2026-12-09T15:36:54.177Z",
+      "expiresAt": "permanent",
+      "tokenType": "telegram_bot"
     }
   ],
   "roles": {
