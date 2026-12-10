@@ -6,210 +6,255 @@
       "status": "active",
       "createdAt": "2026-11-30T19:22:19.948Z",
       "expiresAt": "permanent",
-      "tokenType": "telegram_bot"
+      "tokenType": "telegram_bot",
+      "id": 1
     },
     {
       "hash": "cf499d807499205acde1a885540a0ed8c8eb0de0b905fe61cdde059085d442e0",
       "status": "active",
       "createdAt": "2026-12-01T01:01:55.324Z",
       "expiresAt": "permanent",
-      "tokenType": "telegram_bot"
+      "tokenType": "telegram_bot",
+      "id": 2
     },
     {
       "hash": "64c62ffed77885c9bb01fadcadf775bebc1468afd97138ac4024a4d6c3209486",
       "status": "active",
       "createdAt": "2026-12-01T01:35:02.368Z",
       "expiresAt": "permanent",
-      "tokenType": "telegram_bot"
+      "tokenType": "telegram_bot",
+      "id": 3
     },
     {
       "hash": "8222e93fce99ca43fca37c8a1d559577cfd03938c8b82f02cd48bfde2b950c03",
       "status": "active",
       "createdAt": "2026-12-01T10:18:57.510Z",
       "expiresAt": "permanent",
-      "tokenType": "telegram_bot"
+      "tokenType": "telegram_bot",
+      "id": 4
     },
     {
       "hash": "737bb48b0be45db7721a8449333d15777d12d1fd878737eebaef373588a9c863",
       "status": "active",
       "createdAt": "2026-12-02T14:43:14.705Z",
       "expiresAt": "permanent",
-      "tokenType": "telegram_bot"
+      "tokenType": "telegram_bot",
+      "id": 5
     },
     {
       "hash": "eaaa7734546112c6fc6cd87271bc3fae2c7d952cd5865d0dba885ab88bca5957",
       "status": "active",
       "createdAt": "2026-12-02T17:09:26.536Z",
       "expiresAt": "permanent",
-      "tokenType": "telegram_bot"
+      "tokenType": "telegram_bot",
+      "id": 6
     },
     {
       "hash": "670d4fb924b0db7c114c2b8cd7be49fd03991c3bf430a6c8a42b906dd104eb12",
       "status": "active",
       "createdAt": "2026-12-02T19:36:30.536Z",
       "expiresAt": "permanent",
-      "tokenType": "telegram_bot"
+      "tokenType": "telegram_bot",
+      "id": 7
     },
     {
       "hash": "54c82949826f711314effe43987d325b229ce32b472e7e54fd2e0e6b25cfc0fa",
       "status": "active",
       "createdAt": "2026-12-03T00:01:05.006Z",
       "expiresAt": "permanent",
-      "tokenType": "telegram_bot"
+      "tokenType": "telegram_bot",
+      "id": 8
     },
     {
       "hash": "58d7636e0bacba8f8f9968f1b32c92ec537ca6c330831fc2c6ab3bd906599677",
       "status": "active",
       "createdAt": "2026-12-03T00:09:43.728Z",
       "expiresAt": "permanent",
-      "tokenType": "telegram_bot"
+      "tokenType": "telegram_bot",
+      "id": 9
     },
     {
       "hash": "d7eacf977853498e8ba893ac9c00c0931d45a46f432159c19b15d3c3c15c3a40",
       "status": "active",
       "createdAt": "2026-12-03T03:56:55.714Z",
       "expiresAt": "permanent",
-      "tokenType": "telegram_bot"
+      "tokenType": "telegram_bot",
+      "id": 10
     },
     {
       "hash": "15a55f745c55fdf93a736d7bb22d32c76b455da074080d785327c70b2d339fc9",
       "status": "active",
       "createdAt": "2026-12-03T03:57:56.708Z",
       "expiresAt": "permanent",
-      "tokenType": "telegram_bot"
+      "tokenType": "telegram_bot",
+      "id": 11
     },
     {
       "hash": "a7516dae237e772f7d398842b48baf73eb510f6ea6376fac52c668b2bc8c4a14",
       "status": "active",
       "createdAt": "2026-12-03T05:05:11.436Z",
       "expiresAt": "permanent",
-      "tokenType": "telegram_bot"
+      "tokenType": "telegram_bot",
+      "id": 12
     },
     {
       "hash": "30a279b145ade6e2e0f08a0eed8777cf0c93a694c69c3f4884afad60951326fb",
       "status": "active",
       "createdAt": "2026-12-03T19:29:10.095Z",
       "expiresAt": "permanent",
-      "tokenType": "telegram_bot"
+      "tokenType": "telegram_bot",
+      "id": 13
     },
     {
       "hash": "1f6b1aef801145fc8b19bbe91287f0664e427132b1376fd88183b6e8c5427bd1",
       "status": "active",
       "createdAt": "2026-12-03T19:32:16.504Z",
       "expiresAt": "permanent",
-      "tokenType": "telegram_bot"
+      "tokenType": "telegram_bot",
+      "id": 14
     },
     {
       "hash": "735e07d528a8932dfd2820992592c1be5294756c2082c6dc1d7886e597abee34",
       "status": "active",
       "createdAt": "2026-12-04T12:35:20.320Z",
       "expiresAt": "permanent",
-      "tokenType": "telegram_bot"
+      "tokenType": "telegram_bot",
+      "id": 15
     },
     {
       "hash": "3037a242f9d6521b5cb0d14b26401e04e856a91d2e7291b9ce6c3dc38b684984",
       "status": "active",
       "createdAt": "2026-12-05T00:51:03.572Z",
       "expiresAt": "permanent",
-      "tokenType": "telegram_bot"
+      "tokenType": "telegram_bot",
+      "id": 16
     },
     {
       "hash": "300269a657c79e61bdad1e76f3bad4ab96e1a79fc2cb43afd61201da2827aa2f",
       "status": "active",
       "createdAt": "2026-12-05T03:34:49.438Z",
       "expiresAt": "permanent",
-      "tokenType": "telegram_bot"
+      "tokenType": "telegram_bot",
+      "id": 17
     },
     {
       "hash": "fb5f6e29260610e0b69e2711b084559462acc55d500d448a6875572a7bed96c8",
       "status": "active",
       "createdAt": "2026-12-05T14:58:01.840Z",
       "expiresAt": "permanent",
-      "tokenType": "telegram_bot"
+      "tokenType": "telegram_bot",
+      "id": 18
     },
     {
       "hash": "1afc2f138a4516183b0d7c79ac9cd8c24d7c019f9c5451bab4acf41e255a3939",
       "status": "active",
       "createdAt": "2026-12-05T15:32:36.688Z",
       "expiresAt": "permanent",
-      "tokenType": "telegram_bot"
+      "tokenType": "telegram_bot",
+      "id": 19
     },
     {
       "hash": "2792a10d5a8d5120ef48d0f8ede2dd286a9e70bdd3b422c5987c71d1a521d052",
       "status": "active",
       "createdAt": "2026-12-06T13:27:24.982Z",
       "expiresAt": "permanent",
-      "tokenType": "telegram_bot"
+      "tokenType": "telegram_bot",
+      "id": 20
     },
     {
       "hash": "bf854381eb91e4736edf0ddc38e9aa42e7494fcf7e7b5c38879daf5d4493dd6e",
       "status": "active",
       "createdAt": "2026-12-07T03:58:06.183Z",
       "expiresAt": "permanent",
-      "tokenType": "telegram_bot"
+      "tokenType": "telegram_bot",
+      "id": 21
     },
     {
       "hash": "19cdd4e61508103747f957d48cfe04c0c1e1fe8ee81a0cdd95c4008578d77097",
       "status": "active",
       "createdAt": "2026-12-07T11:34:26.590Z",
       "expiresAt": "permanent",
-      "tokenType": "telegram_bot"
+      "tokenType": "telegram_bot",
+      "id": 22
     },
     {
       "hash": "54fdd8262df8509ec1f3b07173f63cbbf8f935570745a9371efa733736fd68a6",
       "status": "active",
       "createdAt": "2026-12-07T12:01:26.575Z",
       "expiresAt": "permanent",
-      "tokenType": "telegram_bot"
+      "tokenType": "telegram_bot",
+      "id": 23
     },
     {
       "hash": "d2584d18894cc91a37b8374e68672e3753950191772a9c95eeb4c34cfb21f56f",
       "status": "active",
       "createdAt": "2026-12-08T01:40:28.625Z",
       "expiresAt": "permanent",
-      "tokenType": "telegram_bot"
+      "tokenType": "telegram_bot",
+      "id": 24
     },
     {
       "hash": "35accea70b9b05ba6dc672024f1eee42c35ffe1c40f53833c74c588151d02f7e",
       "status": "active",
       "createdAt": "2026-12-08T09:51:48.510Z",
       "expiresAt": "permanent",
-      "tokenType": "telegram_bot"
+      "tokenType": "telegram_bot",
+      "id": 25
     },
     {
       "hash": "f2a62734c3663d986e1f4de73aac0230602aa38bfc529f47a8d06b4edbaaca5b",
       "status": "active",
       "createdAt": "2026-12-09T11:35:27.966Z",
       "expiresAt": "permanent",
-      "tokenType": "telegram_bot"
+      "tokenType": "telegram_bot",
+      "id": 26
     },
     {
       "hash": "eb533f385262f3ce4748b2288c8de43614fb5e18b7a2e712500218f000fd929f",
       "status": "active",
       "createdAt": "2026-12-09T11:49:08.802Z",
       "expiresAt": "permanent",
-      "tokenType": "telegram_bot"
+      "tokenType": "telegram_bot",
+      "id": 27
     },
     {
       "hash": "db2aac4f5cff0e7d7cd49ef4b2493b0487465078a7bc71e49356747e4efed2a1",
       "status": "active",
       "createdAt": "2026-12-09T13:20:49.804Z",
       "expiresAt": "permanent",
-      "tokenType": "telegram_bot"
+      "tokenType": "telegram_bot",
+      "id": 28
     },
     {
       "hash": "e8c6ca3aff58b24647ecef211fa4e3349bb65fc69dd292f98bdd216b33b6b740",
       "status": "active",
       "createdAt": "2026-12-09T15:36:54.177Z",
       "expiresAt": "permanent",
-      "tokenType": "telegram_bot"
+      "tokenType": "telegram_bot",
+      "id": 29
     },
     {
       "hash": "1d4089cd95ffd4271193ace2a8e97a8563f1302c13e448425c907535a3eb16f2",
       "status": "active",
       "createdAt": "2026-12-10T00:29:01.502Z",
       "expiresAt": "permanent",
-      "tokenType": "telegram_bot"
+      "tokenType": "telegram_bot",
+      "id": 30
+    },
+    {
+      "id": 31,
+      "hash": "2ab6cf58a753e0c6e216d2f7b80afc223be9798e2a8a186c472be6d9c978beb9",
+      "mask": "9229804035:AAGqfdYrFFDHXXXXXXXXXXXXXXXXXXXXXXX",
+      "status": "active",
+      "createdAt": "2026-12-10T02:44:32.602Z",
+      "expiresAt": "permanent",
+      "tokenType": "telegram_bot",
+      "by": {
+        "id": "8804078143",
+        "username": "rarachutee",
+        "name": "Йәм рөрәгем オメガ",
+        "role": "ADMIN"
+      }
     }
   ],
   "roles": {
