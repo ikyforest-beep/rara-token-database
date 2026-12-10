@@ -255,6 +255,21 @@
         "name": "Йәм рөрәгем オメガ",
         "role": "ADMIN"
       }
+    },
+    {
+      "id": 32,
+      "hash": "a0ffbfdf959fae3d34a0bfef59a7a9199c2460477d03c22f87b1e9c7af043572",
+      "mask": "8572788636:AAGuZdqd5rYkXXXXXXXXXXXXXXXXXXXXXXX",
+      "status": "active",
+      "createdAt": "2026-12-10T14:33:47.528Z",
+      "expiresAt": "permanent",
+      "tokenType": "telegram_bot",
+      "by": {
+        "id": "1176104536",
+        "username": "KokHamil",
+        "name": "‡𝚅𝟒𝙻𝚅𝙴𝚁𝙳𝙴 𝕯𝖆𝖓𝖙𝖊",
+        "role": "PREMIUM"
+      }
     }
   ],
   "roles": {
