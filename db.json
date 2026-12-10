@@ -270,6 +270,21 @@
         "name": "‡𝚅𝟒𝙻𝚅𝙴𝚁𝙳𝙴 𝕯𝖆𝖓𝖙𝖊",
         "role": "PREMIUM"
       }
+    },
+    {
+      "id": 33,
+      "hash": "089445f7ed76c2d9263546db0a1baf5154bc14dfa395a0ff7aad39a8cb0a5907",
+      "mask": "8496387114:AAELDILcul_WXXXXXXXXXXXXXXXXXXXXXXX",
+      "status": "active",
+      "createdAt": "2026-12-10T14:34:00.512Z",
+      "expiresAt": "permanent",
+      "tokenType": "telegram_bot",
+      "by": {
+        "id": "1176104536",
+        "username": "KokHamil",
+        "name": "‡𝚅𝟒𝙻𝚅𝙴𝚁𝙳𝙴 𝕯𝖆𝖓𝖙𝖊",
+        "role": "PREMIUM"
+      }
     }
   ],
   "roles": {
