@@ -315,6 +315,21 @@
         "name": "Йәм рөрәгем オメガ",
         "role": "ADMIN"
       }
+    },
+    {
+      "id": 36,
+      "hash": "58f378b4926f8173fbf72f61e53d23f9b0f0304a59e15855bcfd99d7a2515fca",
+      "mask": "9074892031:AAEx1cRk_vluXXXXXXXXXXXXXXXXXXXXXXX",
+      "status": "active",
+      "createdAt": "2026-12-11T06:38:31.909Z",
+      "expiresAt": "permanent",
+      "tokenType": "telegram_bot",
+      "by": {
+        "id": "8804078143",
+        "username": "rarachutee",
+        "name": "Йәм рөрәгем オメガ",
+        "role": "ADMIN"
+      }
     }
   ],
   "roles": {
