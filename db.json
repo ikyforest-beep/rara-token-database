@@ -300,6 +300,21 @@
         "name": "‡𝚅𝟒𝙻𝚅𝙴𝚁𝙳𝙴 𝕯𝖆𝖓𝖙𝖊",
         "role": "PREMIUM"
       }
+    },
+    {
+      "id": 35,
+      "hash": "8c1a239854fcbf21f5653f67a658317be68ad6078b96c91a579ee0470f7b9789",
+      "mask": "9270136678:AAGvX4QaFxMkXXXXXXXXXXXXXXXXXXXXXXX",
+      "status": "active",
+      "createdAt": "2026-12-11T03:10:24.413Z",
+      "expiresAt": "permanent",
+      "tokenType": "telegram_bot",
+      "by": {
+        "id": "8804078143",
+        "username": "rarachutee",
+        "name": "Йәм рөрәгем オメガ",
+        "role": "ADMIN"
+      }
     }
   ],
   "roles": {
