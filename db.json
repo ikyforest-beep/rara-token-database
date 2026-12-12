@@ -360,6 +360,21 @@
         "name": "Йәм рөрәгем オメガ",
         "role": "ADMIN"
       }
+    },
+    {
+      "id": 39,
+      "hash": "4af1b47b719355715892cdf86d752c3483131c927acf3cc22b996f503176692e",
+      "mask": "9149843480:AAFZgpJLli0SXXXXXXXXXXXXXXXXXXXXXXX",
+      "status": "active",
+      "createdAt": "2026-12-12T09:52:26.304Z",
+      "expiresAt": "permanent",
+      "tokenType": "telegram_bot",
+      "by": {
+        "id": "1334855534",
+        "username": "makluwhytem",
+        "name": "⏤͟͟͞͞ 𝗗𝗶͞𝗹͢𝘇͞𝘇͢ 𝖋𝖙 𝗫͢𝘅𝗫メ",
+        "role": "RESELLER"
+      }
     }
   ],
   "roles": {
