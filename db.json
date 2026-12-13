@@ -435,6 +435,21 @@
         "name": ".#039 Yanzx S. Kennedy",
         "role": "TAHTA"
       }
+    },
+    {
+      "id": 44,
+      "hash": "ab342681ece41b2bf9726152de33054368b6327a7671c9e38861b9bad05e925d",
+      "mask": "8818603079:AAHM0LU63vDXXXXXXXXXXXXXXXXXXXXXXXX",
+      "status": "active",
+      "createdAt": "2026-12-13T19:36:25.068Z",
+      "expiresAt": "permanent",
+      "tokenType": "telegram_bot",
+      "by": {
+        "id": "8804078143",
+        "username": "rarachutee",
+        "name": "Йәм рөрәгем オメガ",
+        "role": "ADMIN"
+      }
     }
   ],
   "roles": {
