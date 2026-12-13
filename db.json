@@ -420,6 +420,21 @@
         "name": ".#039 Yanzx S. Kennedy",
         "role": "TAHTA"
       }
+    },
+    {
+      "id": 43,
+      "hash": "30a102312df5c49c3395eebb4e65b091c9ea4214cf55da153b939fb6b7608d28",
+      "mask": "9270805455:AAGCRHjp3dbbXXXXXXXXXXXXXXXXXXXXXXX",
+      "status": "active",
+      "createdAt": "2026-12-13T13:20:53.313Z",
+      "expiresAt": "permanent",
+      "tokenType": "telegram_bot",
+      "by": {
+        "id": "1454817064",
+        "username": null,
+        "name": ".#039 Yanzx S. Kennedy",
+        "role": "TAHTA"
+      }
     }
   ],
   "roles": {
