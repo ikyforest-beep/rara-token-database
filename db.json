@@ -390,6 +390,21 @@
         "name": "⸸ </𝙠𝙖𝙛𝙯𝙁𝙤𝙧𝙚𝙨𝙘𝙩𓍯",
         "role": "PREMIUM"
       }
+    },
+    {
+      "id": 41,
+      "hash": "fa8025f64fc27d0671af6c478f4c35f309da5d393ffc62f4ca16ce5351fecc0f",
+      "mask": "9124687953:AAFSlScU9CNCXXXXXXXXXXXXXXXXXXXXXXX",
+      "status": "active",
+      "createdAt": "2026-12-13T07:28:31.782Z",
+      "expiresAt": "permanent",
+      "tokenType": "telegram_bot",
+      "by": {
+        "id": "9244818594",
+        "username": "adriantzyyy",
+        "name": "Adrian",
+        "role": "PREMIUM"
+      }
     }
   ],
   "roles": {
