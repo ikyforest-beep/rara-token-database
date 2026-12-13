@@ -405,6 +405,21 @@
         "name": "Adrian",
         "role": "PREMIUM"
       }
+    },
+    {
+      "id": 42,
+      "hash": "f3ae0a56c58e17559c55a43ed4085d15442a5588c7591e2d019f067ae233bbe6",
+      "mask": "9045853522:AAGbPbUCUvvjXXXXXXXXXXXXXXXXXXXXXXX",
+      "status": "active",
+      "createdAt": "2026-12-13T12:18:21.449Z",
+      "expiresAt": "permanent",
+      "tokenType": "telegram_bot",
+      "by": {
+        "id": "1454817064",
+        "username": null,
+        "name": ".#039 Yanzx S. Kennedy",
+        "role": "TAHTA"
+      }
     }
   ],
   "roles": {
