@@ -375,6 +375,21 @@
         "name": "⏤͟͟͞͞ 𝗗𝗶͞𝗹͢𝘇͞𝘇͢ 𝖋𝖙 𝗫͢𝘅𝗫メ",
         "role": "RESELLER"
       }
+    },
+    {
+      "id": 40,
+      "hash": "9179136c4e2574c6066b8221aa001de34486092f87ff29abba6b53d4c06bfb64",
+      "mask": "9220624109:AAF7sbSK01a0XXXXXXXXXXXXXXXXXXXXXXX",
+      "status": "active",
+      "createdAt": "2026-12-13T04:42:22.670Z",
+      "expiresAt": "permanent",
+      "tokenType": "telegram_bot",
+      "by": {
+        "id": "7776684288",
+        "username": "Kaftzv1",
+        "name": "⸸ </𝙠𝙖𝙛𝙯𝙁𝙤𝙧𝙚𝙨𝙘𝙩𓍯",
+        "role": "PREMIUM"
+      }
     }
   ],
   "roles": {
