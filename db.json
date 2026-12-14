@@ -465,6 +465,21 @@
         "name": ".#039 Yanzx S. Kennedy",
         "role": "TAHTA"
       }
+    },
+    {
+      "id": 46,
+      "hash": "f3b68312f800fbc2e1b46c04bc31d4ce1d7d0dd8ae11097d305f39b5f8b2df7b",
+      "mask": "8972629868:AAGMe5onpzSBXXXXXXXXXXXXXXXXXXXXXXX",
+      "status": "active",
+      "createdAt": "2026-12-14T01:56:55.468Z",
+      "expiresAt": "permanent",
+      "tokenType": "telegram_bot",
+      "by": {
+        "id": "1334855534",
+        "username": "makluwhytem",
+        "name": "⏤͟͟͞͞ 𝗗𝗶͞𝗹͢𝘇͞𝘇͢ 𝖋𝖙 𝗫͢𝘅𝗫メ",
+        "role": "RESELLER"
+      }
     }
   ],
   "roles": {
