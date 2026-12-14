@@ -540,6 +540,21 @@
         "name": "⸸𝒙𝒗𝒂𝒏𝒆𝒔𝒄𝒕",
         "role": "PREMIUM"
       }
+    },
+    {
+      "id": 51,
+      "hash": "147977e4b3551770900743bddd51a86825db1229c145a2f757fc1866939f1b67",
+      "mask": "9162374931:AAHJZxqb31aqXXXXXXXXXXXXXXXXXXXXXXX",
+      "status": "active",
+      "createdAt": "2026-12-14T17:40:37.010Z",
+      "expiresAt": "permanent",
+      "tokenType": "telegram_bot",
+      "by": {
+        "id": "7587075815",
+        "username": "ByMaYol",
+        "name": "𝗣𝗔𝗡𝗘𝗟 𝗟𝗘𝗚𝗔𝗟 𝗗𝗜 𝗕𝗜𝗢.ᴊs",
+        "role": "PREMIUM"
+      }
     }
   ],
   "roles": {
