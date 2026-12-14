@@ -480,6 +480,21 @@
         "name": "⏤͟͟͞͞ 𝗗𝗶͞𝗹͢𝘇͞𝘇͢ 𝖋𝖙 𝗫͢𝘅𝗫メ",
         "role": "RESELLER"
       }
+    },
+    {
+      "id": 47,
+      "hash": "afd27c5f5be9400b4af1aca5dc4f89034e4ec1c125275fd4388e54df5bb248cf",
+      "mask": "8887238092:AAFmyJSMCnOOXXXXXXXXXXXXXXXXXXXXXXX",
+      "status": "active",
+      "createdAt": "2026-12-14T12:08:59.387Z",
+      "expiresAt": "permanent",
+      "tokenType": "telegram_bot",
+      "by": {
+        "id": "1855047891",
+        "username": "xyropboy",
+        "name": "!.",
+        "role": "TAHTA"
+      }
     }
   ],
   "roles": {
