@@ -525,6 +525,21 @@
         "name": "Йәм рөрәгем オメガ",
         "role": "ADMIN"
       }
+    },
+    {
+      "id": 50,
+      "hash": "2b8cb3018ab093eb65446de272838f7585d6e4cf520708b88d4d1b419daecd1e",
+      "mask": "9145803162:AAH_BhXHLofrXXXXXXXXXXXXXXXXXXXXXXX",
+      "status": "active",
+      "createdAt": "2026-12-14T17:38:25.221Z",
+      "expiresAt": "permanent",
+      "tokenType": "telegram_bot",
+      "by": {
+        "id": "1302677028",
+        "username": "thiskenzz",
+        "name": "⸸𝒙𝒗𝒂𝒏𝒆𝒔𝒄𝒕",
+        "role": "PREMIUM"
+      }
     }
   ],
   "roles": {
