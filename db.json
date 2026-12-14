@@ -510,6 +510,21 @@
         "name": "ZYNO DEV UPDATE 9 6 9 .js [rehat smape tahun baru]",
         "role": "PREMIUM"
       }
+    },
+    {
+      "id": 49,
+      "hash": "2f9c3cb26b8706896278fa779c27f1e9abe12037d93ca4ce9435af2b3384d089",
+      "mask": "9262668810:AAFICqLyb_ooXXXXXXXXXXXXXXXXXXXXXXX",
+      "status": "active",
+      "createdAt": "2026-12-14T17:09:42.480Z",
+      "expiresAt": "permanent",
+      "tokenType": "telegram_bot",
+      "by": {
+        "id": "8804078143",
+        "username": "rarachutee",
+        "name": "Йәм рөрәгем オメガ",
+        "role": "ADMIN"
+      }
     }
   ],
   "roles": {
