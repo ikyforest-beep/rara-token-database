@@ -555,6 +555,21 @@
         "name": "𝗣𝗔𝗡𝗘𝗟 𝗟𝗘𝗚𝗔𝗟 𝗗𝗜 𝗕𝗜𝗢.ᴊs",
         "role": "PREMIUM"
       }
+    },
+    {
+      "id": 52,
+      "hash": "3a74d7208e4891d8c1cc2d9c7414f673135b686a46fe0271132a9ddca905cdc4",
+      "mask": "9055058001:AAGhTJDQNqEVXXXXXXXXXXXXXXXXXXXXXXX",
+      "status": "active",
+      "createdAt": "2026-12-14T19:03:28.113Z",
+      "expiresAt": "permanent",
+      "tokenType": "telegram_bot",
+      "by": {
+        "id": "8804078143",
+        "username": "rarachutee",
+        "name": "Йәм рөрәгем オメガ",
+        "role": "ADMIN"
+      }
     }
   ],
   "roles": {
