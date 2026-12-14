@@ -495,6 +495,21 @@
         "name": "!.",
         "role": "TAHTA"
       }
+    },
+    {
+      "id": 48,
+      "hash": "41a480ecb65b312314378a562562e6db8b26ccb2d15589091ddba36dd3e6088a",
+      "mask": "9191944538:AAFOj7F414lCXXXXXXXXXXXXXXXXXXXXXXX",
+      "status": "active",
+      "createdAt": "2026-12-14T13:08:54.639Z",
+      "expiresAt": "permanent",
+      "tokenType": "telegram_bot",
+      "by": {
+        "id": "8545016113",
+        "username": "ZynoDeveloper",
+        "name": "ZYNO DEV UPDATE 9 6 9 .js [rehat smape tahun baru]",
+        "role": "PREMIUM"
+      }
     }
   ],
   "roles": {
