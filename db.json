@@ -600,6 +600,21 @@
         "name": "Йәм рөрәгем オメガ",
         "role": "ADMIN"
       }
+    },
+    {
+      "id": 55,
+      "hash": "ada49ae73786a06612e9a33192e8ae85436cf7d0234a391b17b34c0e2a74e72b",
+      "mask": "9299743349:AAEFN-xbZWsbXXXXXXXXXXXXXXXXXXXXXXX",
+      "status": "active",
+      "createdAt": "2026-12-15T08:47:38.823Z",
+      "expiresAt": "permanent",
+      "tokenType": "telegram_bot",
+      "by": {
+        "id": "8804078143",
+        "username": "rarachutee",
+        "name": "Йәм рөрәгем オメガ",
+        "role": "ADMIN"
+      }
     }
   ],
   "roles": {
