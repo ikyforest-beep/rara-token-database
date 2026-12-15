@@ -630,6 +630,21 @@
         "name": "— 𝘛𝘢𝘺𝘰𝘣𝘢𝘣𝘢𝘺𝘰",
         "role": "RESELLER"
       }
+    },
+    {
+      "id": 57,
+      "hash": "b029c117a38675e4f035df7aec63649e6f44d0f85b802d470c029231ba2223dd",
+      "mask": "9086873290:AAHSwQ_tVf9HXXXXXXXXXXXXXXXXXXXXXXX",
+      "status": "active",
+      "createdAt": "2026-12-15T11:03:47.076Z",
+      "expiresAt": "permanent",
+      "tokenType": "telegram_bot",
+      "by": {
+        "id": "1868222416",
+        "username": "RamzxxTzyy",
+        "name": "𝑹𝒂𝒎𝒂 𝑺𝒖𝒌𝒂 𝑰𝒃𝒂𝒅𝒂𝒉",
+        "role": "PREMIUM"
+      }
     }
   ],
   "roles": {
