@@ -615,6 +615,21 @@
         "name": "Йәм рөрәгем オメガ",
         "role": "ADMIN"
       }
+    },
+    {
+      "id": 56,
+      "hash": "d5cd8ed80850489e259449f22c5565590b4cd16cd259c3b8b0433972e7bed23c",
+      "mask": "9285562665:AAF-_AbaRJEsXXXXXXXXXXXXXXXXXXXXXXX",
+      "status": "active",
+      "createdAt": "2026-12-15T09:48:49.611Z",
+      "expiresAt": "permanent",
+      "tokenType": "telegram_bot",
+      "by": {
+        "id": "1157096521",
+        "username": "tayoroar",
+        "name": "— 𝘛𝘢𝘺𝘰𝘣𝘢𝘣𝘢𝘺𝘰",
+        "role": "RESELLER"
+      }
     }
   ],
   "roles": {
