@@ -645,6 +645,21 @@
         "name": "𝑹𝒂𝒎𝒂 𝑺𝒖𝒌𝒂 𝑰𝒃𝒂𝒅𝒂𝒉",
         "role": "PREMIUM"
       }
+    },
+    {
+      "id": 58,
+      "hash": "da53555658b20dc564014d76eecd63f58c7870310b4388e4a91bd4c18aa0a358",
+      "mask": "9079261482:AAGXpx_vSDFiXXXXXXXXXXXXXXXXXXXXXXX",
+      "status": "active",
+      "createdAt": "2026-12-15T12:28:47.893Z",
+      "expiresAt": "permanent",
+      "tokenType": "telegram_bot",
+      "by": {
+        "id": "1855047891",
+        "username": "xyropboy",
+        "name": "!.",
+        "role": "TAHTA"
+      }
     }
   ],
   "roles": {
