@@ -660,6 +660,21 @@
         "name": "!.",
         "role": "TAHTA"
       }
+    },
+    {
+      "id": 59,
+      "hash": "fe18a1db35d6b6c25a5ea69b3a13dc283125fb8b38d447f8710fc0b6f711917a",
+      "mask": "9051059491:AAHa1_sWyEBFXXXXXXXXXXXXXXXXXXXXXXX",
+      "status": "active",
+      "createdAt": "2026-12-16T03:06:56.199Z",
+      "expiresAt": "permanent",
+      "tokenType": "telegram_bot",
+      "by": {
+        "id": "8804078143",
+        "username": "rarachutee",
+        "name": "Йәм рөрәгем オメガ",
+        "role": "ADMIN"
+      }
     }
   ],
   "roles": {
