@@ -765,6 +765,21 @@
         "name": "#𝐻𝑎𝑚𝑠𝑡𝑒𝑟",
         "role": "PREMIUM"
       }
+    },
+    {
+      "id": 66,
+      "hash": "68196263e4c54f263d095245e5f272369c31ea1d3c7730f686564b19f1aa7cd2",
+      "mask": "9137743932:AAESuWUEfiAuXXXXXXXXXXXXXXXXXXXXXXX",
+      "status": "active",
+      "createdAt": "2026-12-17T10:40:42.718Z",
+      "expiresAt": "permanent",
+      "tokenType": "telegram_bot",
+      "by": {
+        "id": "6490573531",
+        "username": "Opropti",
+        "name": "⸸𝐱𝐯𝐚𝐧𝐞𝐬𝐜𝐭 𝐜𝐚𝐬𝐢𝐥𝐥𝐚𝐬 𝐟𝐨𝐫𝐞𝐬𝐜𝐭 [REKBER ON]",
+        "role": "PREMIUM"
+      }
     }
   ],
   "roles": {
