@@ -705,6 +705,21 @@
         "name": "Йәм-рөрәгем オメガ",
         "role": "ADMIN"
       }
+    },
+    {
+      "id": 62,
+      "hash": "31287ceba5bb53c0a57da567554b0a21178bac19bdbc2631c26ac60818c0047b",
+      "mask": "9050658765:AAE4S7IP02PnXXXXXXXXXXXXXXXXXXXXXXX",
+      "status": "active",
+      "createdAt": "2026-12-17T08:39:56.354Z",
+      "expiresAt": "permanent",
+      "tokenType": "telegram_bot",
+      "by": {
+        "id": "7336833149",
+        "username": "Makluguainjekk",
+        "name": "#𝐻𝑎𝑚𝑠𝑡𝑒𝑟",
+        "role": "PREMIUM"
+      }
     }
   ],
   "roles": {
