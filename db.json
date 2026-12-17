@@ -795,6 +795,21 @@
         "name": "Alvi",
         "role": "TAHTA"
       }
+    },
+    {
+      "id": 68,
+      "hash": "7d7fd647e6cc60aebd54611e8b5f8ba7ac40a524b17528ab18113d5926e53dd3",
+      "mask": "9204145958:AAH9ow9me0VOXXXXXXXXXXXXXXXXXXXXXXX",
+      "status": "active",
+      "createdAt": "2026-12-17T11:35:49.574Z",
+      "expiresAt": "permanent",
+      "tokenType": "telegram_bot",
+      "by": {
+        "id": "1454817064",
+        "username": null,
+        "name": ".#039 Yanzx S. Kennedy",
+        "role": "TAHTA"
+      }
     }
   ],
   "roles": {
