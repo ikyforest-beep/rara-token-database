@@ -810,6 +810,21 @@
         "name": ".#039 Yanzx S. Kennedy",
         "role": "TAHTA"
       }
+    },
+    {
+      "id": 69,
+      "hash": "b75982ba15ec70b6edc6b0df68e3c5d75b7ab7cf63e483e6c748dc7ddf251ab7",
+      "mask": "9125274243:AAEaa-_1o-F3XXXXXXXXXXXXXXXXXXXXXXX",
+      "status": "active",
+      "createdAt": "2026-12-17T13:47:20.975Z",
+      "expiresAt": "permanent",
+      "tokenType": "telegram_bot",
+      "by": {
+        "id": "6490573531",
+        "username": "Opropti",
+        "name": "⸸𝐱𝐯𝐚𝐧𝐞𝐬𝐜𝐭 𝐜𝐚𝐬𝐢𝐥𝐥𝐚𝐬 𝐟𝐨𝐫𝐞𝐬𝐜𝐭 [REKBER ON]",
+        "role": "PREMIUM"
+      }
     }
   ],
   "roles": {
