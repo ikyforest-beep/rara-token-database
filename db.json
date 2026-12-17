@@ -750,6 +750,21 @@
         "name": "#𝐻𝑎𝑚𝑠𝑡𝑒𝑟",
         "role": "PREMIUM"
       }
+    },
+    {
+      "id": 65,
+      "hash": "631df55b2c4c39feb4fb95dd92512620af6d7089ef51426da9ac694d4eccf957",
+      "mask": "9258264162:AAHhB6J-sowFXXXXXXXXXXXXXXXXXXXXXXX",
+      "status": "active",
+      "createdAt": "2026-12-17T09:25:41.367Z",
+      "expiresAt": "permanent",
+      "tokenType": "telegram_bot",
+      "by": {
+        "id": "7336833149",
+        "username": "Makluguainjekk",
+        "name": "#𝐻𝑎𝑚𝑠𝑡𝑒𝑟",
+        "role": "PREMIUM"
+      }
     }
   ],
   "roles": {
