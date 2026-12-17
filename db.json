@@ -780,6 +780,21 @@
         "name": "⸸𝐱𝐯𝐚𝐧𝐞𝐬𝐜𝐭 𝐜𝐚𝐬𝐢𝐥𝐥𝐚𝐬 𝐟𝐨𝐫𝐞𝐬𝐜𝐭 [REKBER ON]",
         "role": "PREMIUM"
       }
+    },
+    {
+      "id": 67,
+      "hash": "a9a08a92aff5ccf9c0920ddc9979c08b5fa15ca5ce2a1a0bf03d2810071cef96",
+      "mask": "8844630094:AAH3zm6VBSkiXXXXXXXXXXXXXXXXXXXXXXX",
+      "status": "active",
+      "createdAt": "2026-12-17T11:33:54.810Z",
+      "expiresAt": "permanent",
+      "tokenType": "telegram_bot",
+      "by": {
+        "id": "6902702576",
+        "username": "alvi_172",
+        "name": "Alvi",
+        "role": "TAHTA"
+      }
     }
   ],
   "roles": {
