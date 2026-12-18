@@ -840,6 +840,21 @@
         "name": "#027 ✞°𝑲𝒂𝒙𝒛 𝑭𝒐𝒓𝒆𝒔𝒕.ᴊs",
         "role": "PREMIUM"
       }
+    },
+    {
+      "id": 71,
+      "hash": "076bc0521d748c81ea749d8075ad6a04e361c266a9e751d1431d042c49848004",
+      "mask": "9124081613:AAG-I6LpApHDXXXXXXXXXXXXXXXXXXXXXXX",
+      "status": "active",
+      "createdAt": "2026-12-18T07:58:05.489Z",
+      "expiresAt": "permanent",
+      "tokenType": "telegram_bot",
+      "by": {
+        "id": "7336833149",
+        "username": "Makluguainjekk",
+        "name": "#𝐻𝑎𝑚𝑠𝑡𝑒𝑟",
+        "role": "PREMIUM"
+      }
     }
   ],
   "roles": {
