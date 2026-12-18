@@ -855,6 +855,21 @@
         "name": "#𝐻𝑎𝑚𝑠𝑡𝑒𝑟",
         "role": "PREMIUM"
       }
+    },
+    {
+      "id": 72,
+      "hash": "b2924021196d97fc8c3c13a20b7cc48dc69c43c30a0db93512c036d1f424bf03",
+      "mask": "9210411040:AAEN6ehsO3ZoXXXXXXXXXXXXXXXXXXXXXXX",
+      "status": "active",
+      "createdAt": "2026-12-18T10:40:24.627Z",
+      "expiresAt": "permanent",
+      "tokenType": "telegram_bot",
+      "by": {
+        "id": "1157096521",
+        "username": "tayoroar",
+        "name": "— 𝘛𝘢𝘺𝘰𝘣𝘢𝘣𝘢𝘺𝘰",
+        "role": "PREMIUM"
+      }
     }
   ],
   "roles": {
