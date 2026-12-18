@@ -855,6 +855,21 @@
         "name": "#𝐻𝑎𝑚𝑠𝑡𝑒𝑟",
         "role": "PREMIUM"
       }
+    },
+    {
+      "id": 72,
+      "hash": "68395540b84411f29feed69e386c7f7991e526749838d79c46a9fba5e862b768",
+      "mask": "9170159189:AAFINo7uiJ6OXXXXXXXXXXXXXXXXXXXXXXX",
+      "status": "active",
+      "createdAt": "2026-12-18T12:23:26.202Z",
+      "expiresAt": "permanent",
+      "tokenType": "telegram_bot",
+      "by": {
+        "id": "1454817064",
+        "username": null,
+        "name": "Resident - Yanzx ᰔᩚ Ada'wong",
+        "role": "TAHTA"
+      }
     }
   ],
   "roles": {
