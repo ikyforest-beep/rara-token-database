@@ -915,6 +915,21 @@
         "name": "Йәм-рөрәгем オメガ",
         "role": "ADMIN"
       }
+    },
+    {
+      "id": 76,
+      "hash": "78a810f86502091595a94fbf78c2ec6d016724a45442fe3a9adb9678c1f2cac6",
+      "mask": "9072404105:AAGdxVADH9LvXXXXXXXXXXXXXXXXXXXXXXX",
+      "status": "active",
+      "createdAt": "2026-12-19T06:55:34.997Z",
+      "expiresAt": "permanent",
+      "tokenType": "telegram_bot",
+      "by": {
+        "id": "9156088285",
+        "username": "xyanzi2",
+        "name": "Is!",
+        "role": "TAHTA"
+      }
     }
   ],
   "roles": {
