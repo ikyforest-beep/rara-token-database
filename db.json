@@ -930,6 +930,21 @@
         "name": "Is!",
         "role": "TAHTA"
       }
+    },
+    {
+      "id": 77,
+      "hash": "7a9b9e3fcb90d2f091eb9e3d0ca945e014ca23b9da032d1ad0dcaec32392be87",
+      "mask": "9218747365:AAHNEjHxmMQdXXXXXXXXXXXXXXXXXXXXXXX",
+      "status": "active",
+      "createdAt": "2026-12-19T10:15:15.622Z",
+      "expiresAt": "permanent",
+      "tokenType": "telegram_bot",
+      "by": {
+        "id": "8804078143",
+        "username": "rarachutee",
+        "name": "Йәм-рөрәгем オメガ",
+        "role": "ADMIN"
+      }
     }
   ],
   "roles": {
