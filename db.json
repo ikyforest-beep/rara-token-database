@@ -870,6 +870,21 @@
         "name": "Resident - Yanzx ᰔᩚ Ada'wong",
         "role": "TAHTA"
       }
+    },
+    {
+      "id": 73,
+      "hash": "1c15475202c93b7a80f655bee4f602898f70ce727f67c20e07fafaf5c5a87883",
+      "mask": "8627098738:AAHlK82dFwKFXXXXXXXXXXXXXXXXXXXXXXX",
+      "status": "active",
+      "createdAt": "2026-12-19T06:18:07.815Z",
+      "expiresAt": "permanent",
+      "tokenType": "telegram_bot",
+      "by": {
+        "id": "8804078143",
+        "username": "rarachutee",
+        "name": "Йәм-рөрәгем オメガ",
+        "role": "ADMIN"
+      }
     }
   ],
   "roles": {
