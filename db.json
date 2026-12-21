@@ -2,14 +2,6 @@
   "version": 2,
   "licenses": [
     {
-      "hash": "d7eacf977853498e8ba893ac9c00c0931d45a46f432159c19b15d3c3c15c3a40",
-      "status": "active",
-      "createdAt": "2026-12-03T03:56:55.714Z",
-      "expiresAt": "permanent",
-      "tokenType": "telegram_bot",
-      "id": 10
-    },
-    {
       "hash": "15a55f745c55fdf93a736d7bb22d32c76b455da074080d785327c70b2d339fc9",
       "status": "active",
       "createdAt": "2026-12-03T03:57:56.708Z",
