@@ -1,6 +1,22 @@
 {
   "version": 2,
-  "licenses": [],
+  "licenses": [
+    {
+      "id": 1,
+      "hash": "4888ca8141ae939310951ca840ee61cfff27d7ceab7c6c988ab5c68ab45bdf1d",
+      "mask": "9097513944:AAGKi1njYQuoXXXXXXXXXXXXXXXXXXXXXXX",
+      "status": "active",
+      "createdAt": "2026-12-21T20:02:01.801Z",
+      "expiresAt": "permanent",
+      "tokenType": "telegram_bot",
+      "by": {
+        "id": "9030916217",
+        "username": "avoyyd",
+        "name": "𝘼𝙫𝙤𝙮𝙮𝙀𝙨𝙘𝙖𝙥𝙚 - オメガ ♞",
+        "role": "ADMIN"
+      }
+    }
+  ],
   "roles": {
     "1157096521": {
       "role": "PREMIUM",
