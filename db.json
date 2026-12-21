@@ -15,6 +15,21 @@
         "name": "𝘼𝙫𝙤𝙮𝙮𝙀𝙨𝙘𝙖𝙥𝙚 - オメガ ♞",
         "role": "ADMIN"
       }
+    },
+    {
+      "id": 2,
+      "hash": "14d317158a357efea9e9ec1f7d88842ac886367e3dfe16c6a05d870186f01fd7",
+      "mask": "9226332273:AAHanLN2gB5oXXXXXXXXXXXXXXXXXXXXXXX",
+      "status": "active",
+      "createdAt": "2026-12-21T20:34:49.445Z",
+      "expiresAt": "permanent",
+      "tokenType": "telegram_bot",
+      "by": {
+        "id": "9030916217",
+        "username": "avoyyd",
+        "name": "𝘼𝙫𝙤𝙮𝙮𝙀𝙨𝙘𝙖𝙥𝙚 - オメガ ♞",
+        "role": "ADMIN"
+      }
     }
   ],
   "roles": {
