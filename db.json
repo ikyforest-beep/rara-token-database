@@ -1,5 +1,21 @@
 {
   "version": 2,
-  "licenses": [],
+  "licenses": [
+    {
+      "id": 1,
+      "hash": "8bd48c68d6513351aca772f23c2e8963a2d4d9547396fd90fc0f4b074dd07e84",
+      "mask": "9020662560:AAG57J8xgrRpXXXXXXXXXXXXXXXXXXXXXXX",
+      "status": "active",
+      "createdAt": "2026-12-23T06:51:59.708Z",
+      "expiresAt": "permanent",
+      "tokenType": "telegram_bot",
+      "by": {
+        "id": "9260285827",
+        "username": "raraaimup",
+        "name": "𖣂︎𝓑𝓻𝓪𝓷𝓭𝓮𝓭 𝓡𝓪𝓻𝓪 .ᐟ♞",
+        "role": "ADMIN"
+      }
+    }
+  ],
   "roles": {}
 }
