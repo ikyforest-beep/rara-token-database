@@ -15,6 +15,21 @@
         "name": "𖣂︎𝓑𝓻𝓪𝓷𝓭𝓮𝓭 𝓡𝓪𝓻𝓪 .ᐟ♞",
         "role": "ADMIN"
       }
+    },
+    {
+      "id": 2,
+      "hash": "2f9c3cb26b8706896278fa779c27f1e9abe12037d93ca4ce9435af2b3384d089",
+      "mask": "9262668810:AAFICqLyb_ooXXXXXXXXXXXXXXXXXXXXXXX",
+      "status": "active",
+      "createdAt": "2026-12-23T06:55:03.240Z",
+      "expiresAt": "permanent",
+      "tokenType": "telegram_bot",
+      "by": {
+        "id": "9260285827",
+        "username": "raraaimup",
+        "name": "𖣂︎𝓑𝓻𝓪𝓷𝓭𝓮𝓭 𝓡𝓪𝓻𝓪 .ᐟ♞",
+        "role": "ADMIN"
+      }
     }
   ],
   "roles": {}
