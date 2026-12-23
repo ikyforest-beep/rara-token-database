@@ -1,67 +1,6 @@
 {
   "version": 2,
-  "licenses": [
-    {
-      "id": 1,
-      "hash": "4888ca8141ae939310951ca840ee61cfff27d7ceab7c6c988ab5c68ab45bdf1d",
-      "mask": "9097513944:AAGKi1njYQuoXXXXXXXXXXXXXXXXXXXXXXX",
-      "status": "active",
-      "createdAt": "2026-12-21T20:02:01.801Z",
-      "expiresAt": "permanent",
-      "tokenType": "telegram_bot",
-      "by": {
-        "id": "9030916217",
-        "username": "avoyyd",
-        "name": "𝘼𝙫𝙤𝙮𝙮𝙀𝙨𝙘𝙖𝙥𝙚 - オメガ ♞",
-        "role": "ADMIN"
-      }
-    },
-    {
-      "id": 2,
-      "hash": "14d317158a357efea9e9ec1f7d88842ac886367e3dfe16c6a05d870186f01fd7",
-      "mask": "9226332273:AAHanLN2gB5oXXXXXXXXXXXXXXXXXXXXXXX",
-      "status": "active",
-      "createdAt": "2026-12-21T20:34:49.445Z",
-      "expiresAt": "permanent",
-      "tokenType": "telegram_bot",
-      "by": {
-        "id": "9030916217",
-        "username": "avoyyd",
-        "name": "𝘼𝙫𝙤𝙮𝙮𝙀𝙨𝙘𝙖𝙥𝙚 - オメガ ♞",
-        "role": "ADMIN"
-      }
-    },
-    {
-      "id": 3,
-      "hash": "e12355cccb1bf8803ce69b66c628a62be5b265f75130f553de71de47a5515f58",
-      "mask": "9242144158:AAGYLr3PwoY2XXXXXXXXXXXXXXXXXXXXXXX",
-      "status": "active",
-      "createdAt": "2026-12-22T03:45:49.912Z",
-      "expiresAt": "permanent",
-      "tokenType": "telegram_bot",
-      "by": {
-        "id": "9030916217",
-        "username": "avoyyd",
-        "name": "𝘼𝙫𝙤𝙮𝙮𝙀𝙨𝙘𝙖𝙥𝙚 - オメガ ♞",
-        "role": "ADMIN"
-      }
-    },
-    {
-      "id": 4,
-      "hash": "2f9c3cb26b8706896278fa779c27f1e9abe12037d93ca4ce9435af2b3384d089",
-      "mask": "9262668810:AAFICqLyb_ooXXXXXXXXXXXXXXXXXXXXXXX",
-      "status": "active",
-      "createdAt": "2026-12-22T07:09:43.098Z",
-      "expiresAt": "permanent",
-      "tokenType": "telegram_bot",
-      "by": {
-        "id": "9030916217",
-        "username": "avoyyd",
-        "name": "𝘼𝙫𝙤𝙮𝙮𝙀𝙨𝙘𝙖𝙥𝙚 - オメガ ♞",
-        "role": "ADMIN"
-      }
-    }
-  ],
+  "licenses": [],
   "roles": {
     "1157096521": {
       "role": "PREMIUM",
