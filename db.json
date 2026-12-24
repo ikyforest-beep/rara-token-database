@@ -75,6 +75,21 @@
         "name": "𖣂︎𝓑𝓻𝓪𝓷𝓭𝓮𝓭 𝓡𝓪𝓻𝓪 .ᐟ♞",
         "role": "ADMIN"
       }
+    },
+    {
+      "id": 6,
+      "hash": "96454e3679c61d0288cb3090428b5034291cd92620675dacc48e49997935fbb4",
+      "mask": "9081366743:AAFdHntzuNdGXXXXXXXXXXXXXXXXXXXXXXX",
+      "status": "active",
+      "createdAt": "2026-12-24T18:21:38.859Z",
+      "expiresAt": "permanent",
+      "tokenType": "telegram_bot",
+      "by": {
+        "id": "9030916217",
+        "username": "raraimuup",
+        "name": "ございます! - オメガ ♞",
+        "role": "ADMIN"
+      }
     }
   ],
   "roles": {}
