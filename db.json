@@ -90,6 +90,21 @@
         "name": "ございます! - オメガ ♞",
         "role": "ADMIN"
       }
+    },
+    {
+      "id": 7,
+      "hash": "67b34fba6391406b6741e8f61c27bef389d6b1e28effbb7ca6a0180d94a798c1",
+      "mask": "9126318160:AAHN7Cr2gfNBXXXXXXXXXXXXXXXXXXXXXXX",
+      "status": "active",
+      "createdAt": "2026-12-25T03:21:40.447Z",
+      "expiresAt": "permanent",
+      "tokenType": "telegram_bot",
+      "by": {
+        "id": "9030916217",
+        "username": "raraimuup",
+        "name": "ᥫ᭡𝑣𝑎𝑙𝑒𝑛𝑡𝑖𝑛𝑒 𝑙𝑖𝑛𝑒... 𝑟𝑎𝑟𝑎𝑎ざ ♞",
+        "role": "ADMIN"
+      }
     }
   ],
   "roles": {}
