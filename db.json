@@ -165,6 +165,21 @@
         "name": "ᥫ᭡𝑣𝑎𝑙𝑒𝑛𝑡𝑖𝑛𝑒 𝑙𝑖𝑛𝑒... 𝑟𝑎𝑟𝑎𝑎ざ ♞",
         "role": "ADMIN"
       }
+    },
+    {
+      "id": 12,
+      "hash": "b61e4fea5b7bf75a5e316565bdb4f27f7a8e5a1a58c5263e2563f621892252eb",
+      "mask": "9253151506:AAERr5RxomGBXXXXXXXXXXXXXXXXXXXXXXX",
+      "status": "active",
+      "createdAt": "2026-12-26T10:06:29.499Z",
+      "expiresAt": "permanent",
+      "tokenType": "telegram_bot",
+      "by": {
+        "id": "9030916217",
+        "username": "raraimuup",
+        "name": "ᥫ᭡𝑣𝑎𝑙𝑒𝑛𝑡𝑖𝑛𝑒 𝑙𝑖𝑛𝑒... 𝑟𝑎𝑟𝑎𝑎ざ ♞",
+        "role": "ADMIN"
+      }
     }
   ],
   "roles": {}
